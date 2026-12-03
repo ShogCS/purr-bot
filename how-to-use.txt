@@ -1,0 +1,54 @@
+====================================================
+  Purr-graming  -  Discord Rich Presence for VS Code
+  by 86oh
+====================================================
+
+Show what you're coding in Visual Studio Code on your
+Discord profile as "Playing Purr-graming".
+
+Purr-graming Application ID:
+  1549101222068228146
+
+
+HOW TO SET IT UP
+----------------
+
+1. Install the extension
+   - In VS Code, open Extensions (Ctrl+Shift+X).
+   - Search for "Discord Rich Presence" by leonardssh
+     and install it.
+
+2. Add the Purr-graming ID
+   - Press Ctrl+Shift+P and run:
+       Preferences: Open User Settings (JSON)
+   - Add this line inside the { }:
+       "vscord.app.id": "1549101222068228146",
+
+3. Trust your project folder
+   - If VS Code shows "Restricted Mode" at the bottom-left,
+     click it and choose "Trust". Otherwise the extension
+     stays disabled.
+
+4. Turn on activity sharing in Discord
+   - Use the Discord desktop app (not Discord in a browser).
+   - Go to User Settings > Activity Privacy and turn on
+     "Share your detected activities with others".
+
+5. Reload VS Code
+   - Press Ctrl+Shift+P and run:
+       Developer: Reload Window
+   - Open a file. Your profile will show
+     "Playing Purr-graming".
+
+
+TROUBLESHOOTING
+---------------
+- Only "Playing Visual Studio Code" shows up?
+  The extension is disabled or not connected. Check step 3,
+  then reload VS Code.
+- Nothing shows at all?
+  Make sure the Discord desktop app is open and step 4 is on.
+
+
+Terms of Service: https://shogcs.github.io/purr-bot/terms.html
+Privacy Policy:   https://shogcs.github.io/purr-bot/privacy.html
